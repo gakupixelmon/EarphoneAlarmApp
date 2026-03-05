@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+  Download Outfit-Bold.ttf from Google Fonts (https://fonts.google.com/specimen/Outfit)
+  and place it here as outfit_bold.ttf
+  Then update this file or reference the ttf directly:
+  android:fontFamily="@font/outfit_bold"
+-->
+<font-family xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <font
+        android:font="@font/outfit_bold_ttf"
+        android:fontStyle="normal"
+        android:fontWeight="700"
+        app:font="@font/outfit_bold_ttf"
+        app:fontStyle="normal"
+        app:fontWeight="700" />
+</font-family>
